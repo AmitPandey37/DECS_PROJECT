@@ -1,0 +1,6 @@
+stubdb.log
+logs/
+build/
+*.o
+kvserver
+loadgen
